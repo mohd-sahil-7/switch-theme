@@ -1,0 +1,19 @@
+*{
+  margin:0;
+}
+body{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+button{cursor: pointer;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: medium;
+  font-family: verdana;
+  font-weight: bold;
+  border: none;
+
+}
+
